@@ -134,6 +134,13 @@
       transition: color 0.2s;
     }
     .nav-links a:hover { color: #fff; }
+    .nav-beta {
+      display: inline-block; margin-left: 6px; padding: 1px 7px;
+      font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+      line-height: 1.5; vertical-align: middle;
+      color: var(--cyan); background: rgba(57,224,255,0.10);
+      border: 1px solid rgba(57,224,255,0.35); border-radius: 999px;
+    }
 
     .nav-cta { font-size: 14px !important; padding: 9px 20px !important; border-radius: 10px !important; }
     .hamburger { display: none; background: none; border: none; color: #fff; cursor: pointer; padding: 4px; }
@@ -686,7 +693,7 @@
     <li><a href="#security">Security</a></li>
     <li><a href="#inheritance">Inheritance</a></li>
     <li><a href="roadmap.html">Roadmap</a></li>
-    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#faq">FAQ</a><span class="nav-beta">Beta</span></li>
   </ul>
 
   <a href="downloads/TrustDCX-latest.apk" class="btn btn-blue nav-cta" download="TrustDCX-V64.apk">Download APK</a>
@@ -705,7 +712,7 @@
   <a href="#security" onclick="closeMenu()">Security</a>
   <a href="#inheritance" onclick="closeMenu()">Inheritance</a>
   <a href="roadmap.html" onclick="closeMenu()">Roadmap</a>
-  <a href="#faq" onclick="closeMenu()">FAQ</a>
+  <a href="#faq" onclick="closeMenu()">FAQ<span class="nav-beta">Beta</span></a>
   <a href="#download" onclick="closeMenu()" style="color:var(--cyan)">↓ Download</a>
 </div>
 
